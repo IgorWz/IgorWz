@@ -2,7 +2,7 @@
 <p align="left">
 Desenvolvedor de Software com experiência em Desenvolvimento Web/Growth. <br>
 Sou motivado por transformar desafios em projetos práticos e com propósito. <br>
-Atualmente atuo como Estagiário de Tech Growth na Flash, onde colaboro na criação de soluções modernas e funcionais. 
+Atualmente atuo como Software Engineer na Flash, onde colaboro na criação de soluções modernas e funcionais. 
 </p>
 
 ## Sobre mim
