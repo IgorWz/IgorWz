@@ -1,39 +1,37 @@
-# 👨‍💻 Olá, eu sou o Igor !
-<p align="left">
-Desenvolvedor de Software com experiência em Desenvolvimento Web & Analytics. <br>
-Sou motivado por transformar desafios em projetos práticos e com propósito. <br>
-Atualmente atuo como Software Engineer na Flash, onde colaboro na criação de soluções modernas e funcionais. 
-</p>
+# Olá, eu sou o Igor 👋
 
-## Sobre mim
+Software Engineer na **[Flash](https://flashapp.com.br)**, com experiência em desenvolvimento web e analytics.
+Gosto de transformar problemas reais em software simples, útil e bem feito.
 
-- 🎓 Graduando em Análise e Desenvolvimento de Sistemas pela Fatec Zona Leste.
-- 🌍 Apaixonado por traduzir desafios complexos em soluções de software funcionais.
+- 🔭 **Hoje:** construindo produtos na Flash
+- 🌱 **Estudando:** desenvolvimento iOS com Swift
+- 🎓 **Formação:** Análise e Desenvolvimento de Sistemas, Fatec Zona Leste
+- 💬 **Pode falar comigo sobre:** Java, Spring, bancos de dados e carreira em tecnologia
 
----
+## 🛠️ Tecnologias
 
-<br>
+<!-- Ajuste a lista para o que você usa de fato: https://github.com/tandpfun/skill-icons#icons-list -->
+[![Tecnologias](https://skillicons.dev/icons?i=java,spring,ts,react,swift,mysql,postgres,docker,git,github,figma&perline=11)](https://skillicons.dev)
+
+## 🚀 Projetos em destaque
+
+| Projeto | Descrição | Stack |
+| --- | --- | --- |
+| [weather-forecast-app](https://github.com/IgorWz/weather-forecast-app) | App de previsão do tempo para iOS | Swift |
+| [generation-bootcamp](https://github.com/IgorWz/generation-bootcamp) | Exercícios e projetos do bootcamp Full-Stack Java da Generation, incluindo uma API de blog com JWT e o front em React | Java · Spring Boot · React |
+<!-- Adicione aqui o payment-processing-platform quando ele tiver código e README -->
+
+## 🎮 Minhas contribuições
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardavieira-dev/eduardavieira-dev/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardavieira-dev/eduardavieira-dev/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/eduardavieira-dev/eduardavieira-dev/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IgorWz/IgorWz/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IgorWz/IgorWz/output/pacman-contribution-graph.svg">
+  <img alt="Gráfico de contribuições do Igor em formato de Pac-Man" src="https://raw.githubusercontent.com/IgorWz/IgorWz/output/pacman-contribution-graph.svg">
 </picture>
 
-###
----
+## 📫 Vamos conversar?
 
-## 💻 Tecnologias e linguagens
+Me chame no LinkedIn ou mande um e-mail.
 
-[![My Skills](https://skillicons.dev/icons?i=java,spring,docker,figma,git,github,mysql,postgres)](https://skillicons.dev)
-
-<p align="left">
-  Vamos nos conectar ? Me envie um e-mail ou uma mensagem no LinkedIn!
-</p>
-
-<p align="left">
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=igormenezeswz@gmail.com" title="Gmail">
-  <img src="https://img.shields.io/badge/-Gmail-FF0000?style=flat-square&labelColor=FF0000&logo=gmail&logoColor=white&link=LINK-DO-SEU-GMAIL" alt="Gmail"/></a>
-  <a href="https://www.linkedin.com/in/igor-menezes-636b60239/" title="LinkedIn">
-  <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=flat-square&logo=Linkedin&logoColor=white&link=LINK-DO-SEU-LINKEDIN" alt="LinkedIn"/></a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igor-menezes-636b60239/)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:igormenezeswz@gmail.com)
