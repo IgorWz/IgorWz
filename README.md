@@ -1,6 +1,6 @@
 # 👨‍💻 Olá, eu sou o Igor !
 <p align="left">
-Desenvolvedor de Software com experiência em Desenvolvimento Web/Growth. <br>
+Desenvolvedor de Software com experiência em Desenvolvimento Web & Analytics. <br>
 Sou motivado por transformar desafios em projetos práticos e com propósito. <br>
 Atualmente atuo como Software Engineer na Flash, onde colaboro na criação de soluções modernas e funcionais. 
 </p>
@@ -8,9 +8,7 @@ Atualmente atuo como Software Engineer na Flash, onde colaboro na criação de s
 ## Sobre mim
 
 - 🎓 Graduando em Análise e Desenvolvimento de Sistemas pela Fatec Zona Leste.
-- 📚 Focado no desenvolvimento <strong>Back-End com Java (Spring Boot) </strong>.
 - 🌍 Apaixonado por traduzir desafios complexos em soluções de software funcionais.
-- 📷 Engajado com a comunidade dev, compartilhando aprendizados e a cobertura de eventos no meu perfil [@igao.dev](https://www.instagram.com/igao.dev/) 
 
 ---
 
@@ -38,6 +36,5 @@ Atualmente atuo como Software Engineer na Flash, onde colaboro na criação de s
   <img src="https://img.shields.io/badge/-Gmail-FF0000?style=flat-square&labelColor=FF0000&logo=gmail&logoColor=white&link=LINK-DO-SEU-GMAIL" alt="Gmail"/></a>
   <a href="https://www.linkedin.com/in/igor-menezes-636b60239/" title="LinkedIn">
   <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=flat-square&logo=Linkedin&logoColor=white&link=LINK-DO-SEU-LINKEDIN" alt="LinkedIn"/></a>
-  <a href="https://www.instagram.com/igao.dev/" title="Instagram">
   <img src="https://img.shields.io/badge/-Instagram-DF0174?style=flat-square&labelColor=DF0174&logo=instagram&logoColor=white&link=LINK-DO-SEU-INSTAGRAM" alt="Instagram"/></a>
 </p>
