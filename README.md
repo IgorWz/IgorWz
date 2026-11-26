@@ -4,7 +4,7 @@ Software Engineer na **[Flash](https://flashapp.com.br)**, com experiência em d
 Gosto de transformar problemas reais em software simples, útil e bem feito.
 
 - 🔭 **Hoje:** construindo produtos na Flash
-- 🌱 **Estudando:** desenvolvimento iOS com Swift
+- 🌱 **Estudando:** analytics engineering e data science
 - 🎓 **Formação:** Análise e Desenvolvimento de Sistemas, Fatec Zona Leste
 - 💬 **Pode falar comigo sobre:** Java, Spring, bancos de dados e carreira em tecnologia
 
