@@ -11,7 +11,7 @@ Gosto de transformar problemas reais em software simples, útil e bem feito.
 ## 🛠️ Tecnologias
 
 <!-- Ajuste a lista para o que você usa de fato: https://github.com/tandpfun/skill-icons#icons-list -->
-[![Tecnologias](https://skillicons.dev/icons?i=java,spring,ts,react,swift,mysql,postgres,docker,git,github,figma&perline=11)](https://skillicons.dev)
+[![Tecnologias](https://skillicons.dev/icons?i=java,spring,ts,react,python,gcp,mysql,postgres,docker,git,github,figma&perline=12)](https://skillicons.dev)
 
 ## 🚀 Projetos em destaque
 
