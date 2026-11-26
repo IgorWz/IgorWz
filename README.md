@@ -13,17 +13,6 @@ Gosto de transformar problemas reais em software simples, útil e bem feito.
 <!-- Ajuste a lista para o que você usa de fato: https://github.com/tandpfun/skill-icons#icons-list -->
 [![Tecnologias](https://skillicons.dev/icons?i=java,spring,ts,react,python,gcp,mysql,postgres,docker,git,github,figma&perline=12)](https://skillicons.dev)
 
-![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
-![Google Tag Manager](https://img.shields.io/badge/Google_Tag_Manager-246FDB?style=for-the-badge&logo=googletagmanager&logoColor=white)
-
-## 🚀 Projetos em destaque
-
-| Projeto | Descrição | Stack |
-| --- | --- | --- |
-| [weather-forecast-app](https://github.com/IgorWz/weather-forecast-app) | App de previsão do tempo para iOS | Swift |
-| [generation-bootcamp](https://github.com/IgorWz/generation-bootcamp) | Exercícios e projetos do bootcamp Full-Stack Java da Generation, incluindo uma API de blog com JWT e o front em React | Java · Spring Boot · React |
-<!-- Adicione aqui o payment-processing-platform quando ele tiver código e README -->
-
 ## 🎮 Minhas contribuições
 
 <picture>
